@@ -1,0 +1,136 @@
+body {
+    background-color: black;
+}
+
+.container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    font-size: 1.3rem;
+    align-items: center;
+    background: linear-gradient(black, rgb(0 0 0 / 0.5));
+}
+
+.CineVillage {
+    padding-left: 5rem;
+    font-size: 2rem;
+}
+
+.CineVillage > p {
+    color: white;
+}
+
+.NavBar {
+    padding-right: 3rem;
+}
+
+.NavBar > a {
+    margin-right: 7rem;
+    text-decoration: none;
+    color: white;
+    padding: 0.5rem 1rem;
+}
+
+.CurrentPage {
+    background-color: red;
+    border-radius: 1rem;
+}
+
+.hero {
+    position: relative;
+    overflow: hidden;
+    background: linear-gradient(to right, rgba(0, 0, 0, 0.9), transparent), url("Images/Image_cinema.png") no-repeat;
+    background-size: cover;
+    margin-bottom: 3rem;
+}
+
+.hero > p {
+    font-size: 1.5rem;
+    color: white;
+    margin-left: 5rem;
+    margin-top: 4rem;
+}
+
+.hero > button {
+    border: 0;
+    font-size: 1.5rem;
+    color: white;
+    border-radius: 1rem;
+    background-color: red;
+    text-shadow: 1px 1px 1px black;
+    box-shadow: inset 2px 2px 3px rgb(255 255 255 / 0.6), inset -2px -2px 3px rgb(0 0 0 / 0.6);
+    padding: 1rem;
+    margin: 1rem 0 3rem 5rem;
+}
+
+.TopPart {
+    font-size: 3rem;
+    margin-top: 7rem;
+    margin-left: 5rem;
+    line-height: 0.8rem;
+}
+
+.TopPart > p:nth-child(1) {
+    color: white;
+}
+
+.TopPart > p:nth-child(2) {
+    color: red;
+}
+
+.filmPart {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    margin-bottom: 3rem;
+}
+
+.filmPreview {
+    border: solid 0.1rem rgba(211, 211, 211, 50%);
+    border-radius: 1rem;
+    width: 30%;
+    margin-bottom: 2rem;
+}
+
+.filmPreview:hover {
+    border: solid 0.1rem white;
+    border-radius: 1.1rem;
+}
+
+.ImageFilm > img{
+    max-width: 100%;
+    border-radius: 1rem 1rem 0 0;
+}
+
+.InfosFilm {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    border-radius: 0 0 1rem 1rem;
+    background-color: #000014;
+    padding-left: 1rem;
+    padding-bottom: 1rem;
+}
+
+.InfosFilm > p:nth-child(1) {
+    color: white;
+    margin-bottom: 0;
+}
+
+.InfosFilm > p:nth-child(2) {
+    color: darkgray;
+}
+
+.InfosFilm > a {
+    color: red;
+}
+
+footer {
+    border-top: 0.1rem solid grey;
+    background-color: black;
+    color: darkgray;
+    padding: 1rem;
+    font-size: 1rem;
+    font-style: italic;
+}
