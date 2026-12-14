@@ -78,6 +78,32 @@ body {
     color: red;
 }
 
+.filmTendances {
+    margin-left: 6rem;
+}
+
+.filmTendances > p {
+    color: white;
+    font-size: 2rem;
+}
+
+.loadMore {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    margin-bottom: 3rem;
+}
+
+.loadMore > button {
+    text-decoration: none;
+    color: lightgray;
+    padding: 1rem;
+    font-size: 1rem;
+    background-color: #000014;
+    border: 0.1rem solid lightgray;
+    border-radius: 1rem;
+}
+
 .filmPart {
     display: flex;
     flex-direction: row;
@@ -87,9 +113,12 @@ body {
 }
 
 .filmPreview {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
     border: solid 0.1rem rgba(211, 211, 211, 50%);
     border-radius: 1rem;
-    width: 30%;
+    width: 25%;
     margin-bottom: 2rem;
 }
 
@@ -99,7 +128,7 @@ body {
 }
 
 .ImageFilm > img{
-    max-width: 100%;
+    width: 100%;
     border-radius: 1rem 1rem 0 0;
 }
 
@@ -107,10 +136,12 @@ body {
     display: flex;
     flex-direction: column;
     justify-content: space-between;
+    border-top: 0.1rem solid white;
     border-radius: 0 0 1rem 1rem;
     background-color: #000014;
     padding-left: 1rem;
     padding-bottom: 1rem;
+    min-height: 5rem;
 }
 
 .InfosFilm > p:nth-child(1) {
