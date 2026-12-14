@@ -1,0 +1,20 @@
+{
+  "name": "mini_projet_cinema",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/Mathias-Collin/Mini_Projet_Cinema#readme",
+  "bugs": {
+    "url": "https://github.com/Mathias-Collin/Mini_Projet_Cinema/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Mathias-Collin/Mini_Projet_Cinema.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start": "npx serve ."
+  }
+}
