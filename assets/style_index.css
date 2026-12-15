@@ -1,5 +1,6 @@
 body {
     background-color: black;
+    font-family: "Roboto Condensed", Arial, sans-serif;
 }
 
 .container {
@@ -100,7 +101,7 @@ body {
     color: lightgray;
     padding: 1rem;
     font-size: 1rem;
-    background-color: #000014;
+    background-color: darkred;
     border: 0.1rem solid lightgray;
     border-radius: 1rem;
 }
