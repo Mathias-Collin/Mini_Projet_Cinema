@@ -45,10 +45,12 @@ async function searchFilm(elmtRecherche) {
         const response = await fetch(`https://www.omdbapi.com/?apikey=8ca61b25&s=${elmtRecherche}`);
         let data = await response.json();
         console.log(data)
-        for (let i = 0; i < data.Search.length; i++) {
-            addFilm(i, data)
+        if (data.Response === "True") {
+            for (let i = 0; i < data.Search.length; i++) {
+                addFilm(i, data)
+            }
+            pageAct += 1;
         }
-        pageAct += 1;
     }
 }
 
@@ -59,10 +61,12 @@ async function loadMore() {
         const response = await fetch(`https://www.omdbapi.com/?apikey=8ca61b25&s=${ActElmtRech}&page=${pageAct}`);
         let data = await response.json();
         console.log(data)
-        for (let i = 0; i < data.Search.length; i++) {
-            addFilm(i, data)
+        if (data.Response === "True") {
+            for (let i = 0; i < data.Search.length; i++) {
+                addFilm(i, data)
+            }
+            pageAct += 1;
         }
-        pageAct += 1;
     }
 }
 

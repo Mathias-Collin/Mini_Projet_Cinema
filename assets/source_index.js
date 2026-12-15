@@ -36,10 +36,12 @@ function addFilm (i, data) {
 async function getFilm () {
     const response = await fetch( `https://www.omdbapi.com/?apikey=8ca61b25&s=movie&y=2024&type=movie&page=${pageAct}`);
     let data = await response.json();
-    for (let i = 0; i < data.Search.length; i++) {
-        addFilm(i, data)
+    if (data.Response === "True") {
+        for (let i = 0; i < data.Search.length; i++) {
+            addFilm(i, data)
+        }
+        pageAct += 1;
     }
-    pageAct += 1;
 }
 
 buttonLoad2024.addEventListener("click", getFilm)
