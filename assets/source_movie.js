@@ -1,8 +1,8 @@
-sectionMoviePart = document.getElementById("moviePart");
-divActorPart = document.getElementById("actorPart");
+const sectionMoviePart = document.getElementById("moviePart");
+const divActorPart = document.getElementById("actorPart");
 
  async function initElmts () {
-     imdbID = sessionStorage.getItem("imdbID");
+     let imdbID = sessionStorage.getItem("imdbID");
      const response = await fetch(`https://www.omdbapi.com/?apikey=8ca61b25&i=${imdbID}&plot=full`);
      const data = await response.json();
      if (data.Response === "True") {
