@@ -7,8 +7,8 @@ let pageAct = 1;
 let ActElmtRech = "";
 
 function addToSessionStorage (i, data) {
-    sessionStorage.clear()
-    sessionStorage.setItem("imdbID", data.Search[i].imdbID)
+    sessionStorage.clear();
+    sessionStorage.setItem("imdbID", data.Search[i].imdbID);
 }
 
 function addFilm (i, data) {
@@ -51,7 +51,6 @@ async function searchFilm(elmtRecherche) {
     } else {
         const response = await fetch(`https://www.omdbapi.com/?apikey=8ca61b25&s=${elmtRecherche}`);
         let data = await response.json();
-        console.log(data)
         if (data.Response === "True") {
             for (let i = 0; i < data.Search.length; i++) {
                 addFilm(i, data)
@@ -67,7 +66,6 @@ async function loadMore() {
     } else {
         const response = await fetch(`https://www.omdbapi.com/?apikey=8ca61b25&s=${ActElmtRech}&page=${pageAct}`);
         let data = await response.json();
-        console.log(data)
         if (data.Response === "True") {
             for (let i = 0; i < data.Search.length; i++) {
                 addFilm(i, data)
