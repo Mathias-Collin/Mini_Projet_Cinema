@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Page de recherche</title>
+    <link rel="stylesheet" href="../assets/style_search.css">
+</head>
+
+<body>
+<script type="module" src="../assets/source_search.js" defer></script>
+    <header>
+        <nav class="container">
+            <div class="CineVillage">
+                <p>CinéVillage</p>
+            </div>
+            <div class="NavBar">
+                <a href="../index.html" >Accueil</a>
+                <a href="" class="CurrentPage">Recherche</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="TopPart">
+                <p>Rechercher</p>
+                <p>un film</p>
+            </div>
+            <p>Trouvez rapidement votre prochain film dans notre catalogue</p>
+        </section>
+        <section class="searchBar">
+            <input type="text" id="searchInput" placeholder="Rechercher un film...">
+        </section>
+        <section class="searchResults" id="sectionSearchResults">
+        </section>
+        <div class="loadMore">
+            <button type="button" id="loadButton">↻ Charger plus de films</button>
+        </div>
+
+    </main>
+</body>
+
+<footer>
+    <p>- CinéVillage</p>
+</footer>
+
+</html>

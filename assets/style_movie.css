@@ -1,0 +1,111 @@
+body {
+    background-color: black;
+    font-family: "Roboto Condensed", Arial, sans-serif;
+}
+
+.container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    font-size: 1.3rem;
+    align-items: center;
+    background: linear-gradient(black, rgb(0 0 0 / 0.5));
+    border-bottom: 0.1rem solid white;
+}
+
+.CineVillage {
+    padding-left: 5rem;
+    font-size: 2rem;
+}
+
+.CineVillage > p {
+    color: white;
+}
+
+.NavBar {
+    padding-right: 3rem;
+}
+
+.NavBar > a {
+    margin-right: 7rem;
+    text-decoration: none;
+    color: white;
+    padding: 0.5rem 1rem;
+}
+
+.moviePart {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+    background-color: #320000;
+    padding: 5rem 0;
+    border-bottom: 0.1rem solid lightgray;
+}
+
+.moviePoster {
+    width: 30%;
+}
+
+.moviePoster > img {
+    max-width: 100%;
+}
+
+.movieInfos {
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    width: 55%;
+}
+
+.movieInfos > p:nth-child(1) {
+    color: white;
+    font-size: 3rem;
+    margin-top: 0;
+    margin-bottom: 0.5rem;
+    font-weight: bold;
+}
+
+.noteGenre {
+    display: flex;
+    flex-direction: row;
+}
+
+.noteGenre  p {
+    color: lightgray;
+    font-size: 1rem;
+}
+
+.noteGenre > p:nth-child(1) {
+    margin-right: 0.3rem;
+}
+
+.movieInfos > p:nth-child(3) {
+    color: lightgray;
+    font-size: 1rem;
+}
+
+.actorPart {
+    margin-left: 5rem;
+    margin-bottom: 3rem;
+}
+
+.actorPart > p{
+    color: white;
+    font-size: 2rem;
+    font-weight: bolder;
+}
+
+.actorPart > ul > li{
+    color: white;
+    font-size: 1.3rem;
+}
+
+footer {
+    border-top: 0.1rem solid grey;
+    background-color: black;
+    color: darkgray;
+    padding: 1rem;
+    font-size: 1rem;
+    font-style: italic;
+}
