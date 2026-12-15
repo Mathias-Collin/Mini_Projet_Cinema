@@ -4,8 +4,8 @@ const buttonLoad2024 = document.getElementById("load2024");
 let pageAct = 1;
 
 function addToSessionStorage (i, data) {
-    sessionStorage.clear()
-    sessionStorage.setItem("imdbID", data.Search[i].imdbID)
+    sessionStorage.clear();
+    sessionStorage.setItem("imdbID", data.Search[i].imdbID);
 }
 
 function addFilm (i, data) {
