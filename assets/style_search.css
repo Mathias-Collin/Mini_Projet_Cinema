@@ -1,0 +1,168 @@
+body {
+    background-color: black;
+}
+
+.container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    font-size: 1.3rem;
+    align-items: center;
+    background: linear-gradient(black, rgb(0 0 0 / 0.5));
+    border-bottom: 0.1rem solid white;
+}
+
+.CineVillage {
+    padding-left: 5rem;
+    font-size: 2rem;
+}
+
+.CineVillage > p {
+    color: white;
+}
+
+.NavBar {
+    padding-right: 3rem;
+}
+
+.NavBar > a {
+    margin-right: 7rem;
+    text-decoration: none;
+    color: white;
+    padding: 0.5rem 1rem;
+}
+
+.CurrentPage {
+    background-color: darkred;
+    border-radius: 1rem;
+}
+
+.hero {
+    position: relative;
+    overflow: hidden;
+    background: linear-gradient(to right, rgba(0, 0, 0, 0.9), transparent), url("Images/Image_cinema.png") no-repeat;
+    background-size: cover;
+    margin-bottom: 3rem;
+}
+
+.hero > p {
+    font-size: 1.2rem;
+    color: lightgray;
+    font-style: italic;
+    margin-left: 5rem;
+    margin-top: 1rem;
+}
+
+.TopPart {
+    display: flex;
+    flex-direction: row;
+    font-size: 3rem;
+    margin-top: 1rem;
+    margin-left: 5rem;
+    line-height: 0.8rem;
+}
+
+.TopPart > p:nth-child(1) {
+    color: white;
+}
+
+.TopPart > p:nth-child(2) {
+    margin-left: 0.75rem;
+    color: red;
+}
+
+.searchBar {
+    margin-bottom: 2rem;
+}
+
+.searchBar > input {
+    margin-left: 5rem;
+    margin-right: 5rem;
+    background-color: #000014;
+    color: darkgray;
+    border: 0.1rem solid darkgray;
+    padding: 1rem;
+    border-radius: 1rem;
+    width: 88%;
+}
+
+.searchResults {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    margin-bottom: 3rem;
+}
+
+.filmPreview {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    border: solid 0.1rem rgba(211, 211, 211, 50%);
+    border-radius: 1rem;
+    width: 25%;
+    margin-bottom: 2rem;
+}
+
+.filmPreview:hover {
+    border: solid 0.1rem white;
+    border-radius: 1.1rem;
+}
+
+.ImageFilm > img{
+    width: 100%;
+    border-radius: 1rem 1rem 0 0;
+}
+
+.InfosFilm {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    border-top: 0.1rem solid white;
+    border-radius: 0 0 1rem 1rem;
+    background-color: #000014;
+    padding-left: 1rem;
+    padding-bottom: 1rem;
+    min-height: 5rem;
+}
+
+.InfosFilm > p:nth-child(1) {
+    color: white;
+    margin-bottom: 0;
+}
+
+.InfosFilm > p:nth-child(2) {
+    color: darkgray;
+}
+
+.InfosFilm > a {
+    color: darkred;
+}
+
+.loadMore {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    margin-bottom: 3rem;
+}
+
+.loadMore > button {
+    text-decoration: none;
+    color: lightgray;
+    padding: 1rem;
+    font-size: 1rem;
+    background-color: darkred;
+    border: 0.1rem solid lightgray;
+    border-radius: 1rem;
+}
+
+
+footer {
+    margin-top: 2rem ;
+    border-top: 0.1rem solid grey;
+    background-color: black;
+    color: darkgray;
+    padding: 1rem;
+    font-size: 1rem;
+    font-style: italic;
+}
