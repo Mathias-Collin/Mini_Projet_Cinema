@@ -6,6 +6,11 @@ let searchTimeout;
 let pageAct = 1;
 let ActElmtRech = "";
 
+function addToSessionStorage (i, data) {
+    sessionStorage.clear()
+    sessionStorage.setItem("imdbID", data.Search[i].imdbID)
+}
+
 function addFilm (i, data) {
     const newFilmPreviewDiv = document.createElement("div");
     newFilmPreviewDiv.setAttribute("class", "filmPreview");
@@ -27,6 +32,8 @@ function addFilm (i, data) {
 
     const newA = document.createElement("a")
     newA.textContent = "En savoir plus →"
+    newA.setAttribute("href", "../pages/movie.html")
+    newA.addEventListener("click",() => {addToSessionStorage(i, data)})
 
     newInfosFilmDiv.appendChild(newP)
     newInfosFilmDiv.appendChild(newA)

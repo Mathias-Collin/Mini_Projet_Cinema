@@ -3,6 +3,11 @@ const sectionFilms = document.getElementById("sectionFilms");
 const buttonLoad2024 = document.getElementById("load2024");
 let pageAct = 1;
 
+function addToSessionStorage (i, data) {
+    sessionStorage.clear()
+    sessionStorage.setItem("imdbID", data.Search[i].imdbID)
+}
+
 function addFilm (i, data) {
     const newFilmPreviewDiv = document.createElement("div");
     newFilmPreviewDiv.setAttribute("class", "filmPreview");
@@ -24,6 +29,8 @@ function addFilm (i, data) {
 
     const newA = document.createElement("a")
     newA.textContent = "En savoir plus →"
+    newA.setAttribute("href", "../pages/movie.html")
+    newA.addEventListener("click",() => {addToSessionStorage(i, data)})
 
     newInfosFilmDiv.appendChild(newP)
     newInfosFilmDiv.appendChild(newA)
