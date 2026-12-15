@@ -9,6 +9,7 @@ body {
     font-size: 1.3rem;
     align-items: center;
     background: linear-gradient(black, rgb(0 0 0 / 0.5));
+    border-bottom: 0.1rem solid white;
 }
 
 .CineVillage {
@@ -32,7 +33,7 @@ body {
 }
 
 .CurrentPage {
-    background-color: red;
+    background-color: darkred;
     border-radius: 1rem;
 }
 
@@ -56,7 +57,7 @@ body {
     font-size: 1.5rem;
     color: white;
     border-radius: 1rem;
-    background-color: red;
+    background-color: darkred;
     text-shadow: 1px 1px 1px black;
     box-shadow: inset 2px 2px 3px rgb(255 255 255 / 0.6), inset -2px -2px 3px rgb(0 0 0 / 0.6);
     padding: 1rem;
@@ -154,7 +155,7 @@ body {
 }
 
 .InfosFilm > a {
-    color: red;
+    color: darkred;
 }
 
 footer {
